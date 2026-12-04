@@ -1,0 +1,61 @@
+<mxfile host="65bd71144e">
+    <diagram id="bx-6D4hw66laI1V7l-u2" name="Классификация средств ТЗИ">
+        <mxGraphModel dx="676" dy="445" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="OgnxI8Wcu645xHQA3W_X-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="&lt;b&gt;Средства технической защиты информации (ТЗИ)&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="50" width="320" x="474" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="OgnxI8Wcu645xHQA3W_X-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" value="&lt;b&gt;Физические средства&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="45" width="170" x="250" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="OgnxI8Wcu645xHQA3W_X-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" value="&lt;b&gt;Пассивные технические&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="45" width="175" x="445" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="OgnxI8Wcu645xHQA3W_X-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" value="&lt;b&gt;Активные технические&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="45" width="175" x="645" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="OgnxI8Wcu645xHQA3W_X-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" value="&lt;b&gt;Программно-аппаратные&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="45" width="175" x="845" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="OgnxI8Wcu645xHQA3W_X-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="СКУД, турникеты, бронированные двери, сейфы, видеонаблюдение" vertex="1">
+                    <mxGeometry height="80" width="170" x="250" y="310" as="geometry"/>
+                </mxCell>
+                <mxCell id="OgnxI8Wcu645xHQA3W_X-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="Экранирование помещений и кабелей, сетевые фильтры, звукоизоляция" vertex="1">
+                    <mxGeometry height="80" width="175" x="445" y="310" as="geometry"/>
+                </mxCell>
+                <mxCell id="OgnxI8Wcu645xHQA3W_X-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="Генераторы акустического и виброакустического шума, генераторы ЭМ-помех" vertex="1">
+                    <mxGeometry height="80" width="175" x="645" y="310" as="geometry"/>
+                </mxCell>
+                <mxCell id="OgnxI8Wcu645xHQA3W_X-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="Криптография, электронные ключи, межсетевые экраны, системы IDS/IPS" vertex="1">
+                    <mxGeometry height="80" width="175" x="845" y="310" as="geometry"/>
+                </mxCell>
+                <mxCell id="OgnxI8Wcu645xHQA3W_X-10" edge="1" parent="1" source="OgnxI8Wcu645xHQA3W_X-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="OgnxI8Wcu645xHQA3W_X-2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="OgnxI8Wcu645xHQA3W_X-11" edge="1" parent="1" source="OgnxI8Wcu645xHQA3W_X-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="OgnxI8Wcu645xHQA3W_X-3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="OgnxI8Wcu645xHQA3W_X-12" edge="1" parent="1" source="OgnxI8Wcu645xHQA3W_X-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="OgnxI8Wcu645xHQA3W_X-4">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="OgnxI8Wcu645xHQA3W_X-13" edge="1" parent="1" source="OgnxI8Wcu645xHQA3W_X-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="OgnxI8Wcu645xHQA3W_X-5">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="OgnxI8Wcu645xHQA3W_X-14" edge="1" parent="1" source="OgnxI8Wcu645xHQA3W_X-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="OgnxI8Wcu645xHQA3W_X-6">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="OgnxI8Wcu645xHQA3W_X-15" edge="1" parent="1" source="OgnxI8Wcu645xHQA3W_X-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="OgnxI8Wcu645xHQA3W_X-7">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="OgnxI8Wcu645xHQA3W_X-16" edge="1" parent="1" source="OgnxI8Wcu645xHQA3W_X-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="OgnxI8Wcu645xHQA3W_X-8">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="OgnxI8Wcu645xHQA3W_X-17" edge="1" parent="1" source="OgnxI8Wcu645xHQA3W_X-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="OgnxI8Wcu645xHQA3W_X-9">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

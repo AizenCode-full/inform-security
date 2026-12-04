@@ -1,0 +1,61 @@
+<mxfile host="65bd71144e">
+    <diagram id="pMQEdYnfGnGkJWOESjBJ" name="Каналы утечки информации">
+        <mxGraphModel dx="676" dy="445" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="1TToBdEM5BYhP01i6Xa6-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" value="&lt;b&gt;Объект информатизации&lt;/b&gt;&lt;br&gt;(серверы, АРМ, переговорная)" vertex="1">
+                    <mxGeometry height="80" width="170" x="350" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="1TToBdEM5BYhP01i6Xa6-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" value="&lt;b&gt;Акустический канал&lt;/b&gt; (микрофоны, стетоскопы)" vertex="1">
+                    <mxGeometry height="45" width="270" x="590" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="1TToBdEM5BYhP01i6Xa6-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" value="&lt;b&gt;Электромагнитный (ПЭМИН)&lt;/b&gt; (излучения мониторов)" vertex="1">
+                    <mxGeometry height="45" width="270" x="590" y="185" as="geometry"/>
+                </mxCell>
+                <mxCell id="1TToBdEM5BYhP01i6Xa6-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" value="&lt;b&gt;Оптический канал&lt;/b&gt; (наблюдение, скрытые камеры)" vertex="1">
+                    <mxGeometry height="45" width="270" x="590" y="265" as="geometry"/>
+                </mxCell>
+                <mxCell id="1TToBdEM5BYhP01i6Xa6-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" value="&lt;b&gt;Сетевой канал&lt;/b&gt; (перехват трафика, вредоносное ПО)" vertex="1">
+                    <mxGeometry height="45" width="270" x="590" y="345" as="geometry"/>
+                </mxCell>
+                <mxCell id="1TToBdEM5BYhP01i6Xa6-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" value="&lt;b&gt;Материально-вещественный&lt;/b&gt; (кража дисков, бумаг)" vertex="1">
+                    <mxGeometry height="45" width="270" x="590" y="420" as="geometry"/>
+                </mxCell>
+                <mxCell id="1TToBdEM5BYhP01i6Xa6-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" value="&lt;b&gt;Злоумышленник / Средства технической разведки&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="80" width="180" x="930" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="1TToBdEM5BYhP01i6Xa6-8" edge="1" parent="1" source="1TToBdEM5BYhP01i6Xa6-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="1TToBdEM5BYhP01i6Xa6-2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="1TToBdEM5BYhP01i6Xa6-9" edge="1" parent="1" source="1TToBdEM5BYhP01i6Xa6-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="1TToBdEM5BYhP01i6Xa6-3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="1TToBdEM5BYhP01i6Xa6-10" edge="1" parent="1" source="1TToBdEM5BYhP01i6Xa6-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="1TToBdEM5BYhP01i6Xa6-4">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="1TToBdEM5BYhP01i6Xa6-11" edge="1" parent="1" source="1TToBdEM5BYhP01i6Xa6-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="1TToBdEM5BYhP01i6Xa6-5">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="1TToBdEM5BYhP01i6Xa6-12" edge="1" parent="1" source="1TToBdEM5BYhP01i6Xa6-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="1TToBdEM5BYhP01i6Xa6-6">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="1TToBdEM5BYhP01i6Xa6-13" edge="1" parent="1" source="1TToBdEM5BYhP01i6Xa6-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="1TToBdEM5BYhP01i6Xa6-7">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="1TToBdEM5BYhP01i6Xa6-14" edge="1" parent="1" source="1TToBdEM5BYhP01i6Xa6-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="1TToBdEM5BYhP01i6Xa6-7">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="1TToBdEM5BYhP01i6Xa6-15" edge="1" parent="1" source="1TToBdEM5BYhP01i6Xa6-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="1TToBdEM5BYhP01i6Xa6-7">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="1TToBdEM5BYhP01i6Xa6-16" edge="1" parent="1" source="1TToBdEM5BYhP01i6Xa6-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="1TToBdEM5BYhP01i6Xa6-7">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="1TToBdEM5BYhP01i6Xa6-17" edge="1" parent="1" source="1TToBdEM5BYhP01i6Xa6-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="1TToBdEM5BYhP01i6Xa6-7">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
